@@ -1,7 +1,8 @@
 # Technologies Used
 
-- React 
+- React
 <img src="https://user-images.githubusercontent.com/67049621/230696912-36bea353-ea9b-46aa-8225-55334e7c3a1c.png" alt="ReactLogo" width="50px"/>
+
 - PostgreSQL 
 <img src="https://user-images.githubusercontent.com/67049621/230696912-36bea353-ea9b-46aa-8225-55334e7c3a1c.png" alt="PostgreSQLogo" width="50px"/>
 - Prisma ORM 
